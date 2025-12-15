@@ -1,0 +1,4 @@
+{
+    "command": "flutter build apk --release --target-platform android-x64",
+    "working_directory": "/home/kavia/workspace/code-generation/interactive-tic-tac-toe-186623-186632/tic_tac_toe_frontend"
+}
